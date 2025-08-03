@@ -1,0 +1,13 @@
+[SECTION] CONTRACT_DEPENDENCY_RULE
+Signed contract documents may act as project execution dependencies.
+
+Examples:
+
+Statement of Work approval
+Vendor agreement
+Supplier confirmation
+
+[SECTION] DELIVERY_COMMITMENT
+Contract commitments must align with project milestone delivery schedule.
+
+Failure to meet contractual prerequisites may create project risks.

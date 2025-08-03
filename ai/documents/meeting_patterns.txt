@@ -1,0 +1,51 @@
+[SECTION] MEETING_RAIDD_EXTRACTION
+Meeting transcripts must be analyzed to extract RAIDD items.
+
+Indicators:
+
+Risk:
+possible delay
+concern about
+risk of failure
+
+Issue:
+system error
+blocking problem
+environment failure
+
+Dependency:
+waiting for access
+dependent on vendor
+requires external approval
+
+Decision:
+team agreed
+scope approved
+timeline confirmed
+
+Assumption:
+assuming compatibility
+expected availability
+planned resource support
+
+[SECTION] MEETING_SUMMARY_STRUCTURE
+Meeting summaries must contain structured sections:
+
+Meeting Overview
+Key Progress
+Risks Identified
+Issues Identified
+Dependencies Identified
+Decisions Made
+Action Items
+
+[SECTION] ACTION_ITEM_DETECTION
+Statements containing task assignment or follow up responsibility must be classified as Action Items.
+
+Indicators:
+
+will prepare
+assigned to
+responsible for
+to be completed by
+follow up required

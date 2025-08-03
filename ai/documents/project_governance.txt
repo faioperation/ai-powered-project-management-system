@@ -1,0 +1,22 @@
+[SECTION] RAIDD_GOVERNANCE_MONITORING
+Project governance requires continuous monitoring of RAIDD elements.
+
+Weekly governance review must include:
+
+Risk review
+Issue resolution tracking
+Dependency validation
+Decision log review
+Assumption validation
+
+[SECTION] DECISION_LOG_STRUCTURE
+Project decisions must be recorded with:
+
+decision description
+decision owner
+decision date
+delivery impact
+
+[SECTION] GOVERNANCE_ALERT
+If risk or issue impacts delivery milestone,
+governance escalation must be triggered.
