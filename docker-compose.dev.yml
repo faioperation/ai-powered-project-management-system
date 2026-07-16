@@ -1,0 +1,18 @@
+services:
+  backend:
+    command: npm run dev
+    volumes:
+      - ./backend/src:/app/src
+      - ./backend/prisma:/app/prisma
+      - backend-uploads:/app/uploads
+
+  ai:
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    volumes:
+      - ./ai:/app
+
+  frontend:
+    command: npm run dev
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/public:/app/public

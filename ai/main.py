@@ -21,24 +21,11 @@ app.include_router(router)
 
 
 @app.on_event("startup")
-async def start():
-    if not scheduler.running:
-        scheduler.start()
-        logging.info("✅ Scheduler started.")
-
-
-@app.on_event("shutdown")
-async def stop():
-    if scheduler.running:
-        scheduler.shutdown()
-        logging.info(" Scheduler stopped.")
-
-@app.on_event("startup")
-async def start():
+async def startup_event():
     start_scheduler()
 
 @app.on_event("shutdown")
-async def stop():
+async def shutdown_event():
     stop_scheduler()
 
 

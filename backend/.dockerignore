@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.env
+.env.production
+.env.development
+.git
+.github
+Dockerfile
+docker-compose*
+README.md
+uploads/*
